@@ -9,7 +9,7 @@
   <strong>Test build for desktop Chrome</strong><br>
   <a href="https://github.com/GachiStaffilakok/Night-Mood-Releases/raw/refs/heads/main/NightMood-Chrome-0.1.52.zip"><img width="318" alt="Download Night Mood 0.1.52 for Chrome" src="art/download.png"></a><br>
   <a href="https://github.com/GachiStaffilakok/Night-Mood-Releases/raw/refs/heads/main/NightMood-Chrome-0.1.52.zip"><strong>0.1.52 · ZIP, 465 KiB</strong></a> · <a href="NightMood-Chrome-0.1.52.zip.sha256">SHA-256</a><br>
-  Russian interface
+  Russian interface · <a href="GUIDE.md"><strong>How to use Night Mood</strong></a>
 </p>
 
 <p align="center">
@@ -111,14 +111,14 @@ Updates are manual. **Save any unfinished work in open tabs first.**
 
 ## Settings
 
-**The Chrome panel is in Russian.** These English guides show where to click.
+**The Chrome panel is in Russian.** These English illustrations show where to click. The [step-by-step guide](GUIDE.md) pairs the Russian buttons with English explanations and screenshots from Chrome.
 
 <p align="center">
   <img width="370" alt="Original page. The cat is awake. Back to Auto is below the cat." src="art/guide-original.png">
   <img width="370" alt="Dark page. The cat is asleep. Restore original is below the cat. The mode menu is at the bottom left." src="art/guide-auto.png">
 </p>
 
-**Want the original page back?** Click the sleeping cat. To switch back to Auto, open the menu at the bottom left and choose the first option.
+**Want the original page back?** Open the bottom-left menu and choose **Original**, the last option. Choose **Auto**, the first option, to switch back. The cat sleeps on sites with their own dark theme too, so check the button below it before clicking.
 
 <p align="center">
   <picture>
@@ -133,12 +133,12 @@ Updates are manual. **Save any unfinished work in open tabs first.**
   <img width="370" alt="Colors and light. The shared palette switch is on. Brightness, contrast and warmth are below the color choices." src="art/guide-palette.png">
 </p>
 
-**Give one site different colors.** Turn off the shared palette switch and choose the right tab, **This site**. Other sites keep your shared colors.
+**Give one site different colors.** Turn off the shared palette switch. This restores any earlier exceptions. Choose the right tab, **This site**, and pick a palette for the current site.
 
 <details>
 <summary><strong>A light page stayed light</strong></summary>
 
-Check an ordinary website first. Chrome's own settings pages cannot use Night Mood. Open **All sites** at the top right and check that Night Mood is running. Choose **Always** on the left to let Auto work even when your computer uses a light theme. Check that Chrome allows Night Mood to run on the site, then reload the tab.
+Check an ordinary website first. Chrome's own settings pages cannot use Night Mood. Open **All sites** at the top right and check that Night Mood is running. Choose **Always** on the left to let Auto work even when your computer uses a light theme. Check that Chrome allows Night Mood to run on the site, save your work and reload the tab. [Look up the heading in the panel](GUIDE.md#troubleshooting).
 
 <p align="center">
   <img width="370" alt="All sites. Choose Always on the left to run Auto regardless of the computer's theme." src="art/guide-settings.png">
