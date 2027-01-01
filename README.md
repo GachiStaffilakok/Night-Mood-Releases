@@ -1,51 +1,76 @@
-![Night Mood. A sleepy black cat on a red blanket under the stars. Dark mode for Chrome.](cover.png)
-
 <p align="center">
-  <strong>Night Mood turns light pages dark.</strong><br>
-  If a site already uses a dark theme, Auto leaves it alone.
+  <picture>
+    <source media="(max-width: 600px)" srcset="art/cover-narrow.png">
+    <img width="900" alt="Night Mood · Dark mode for Chrome. A black cat sleeps under the stars." src="art/cover.png">
+  </picture>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/GachiStaffilakok/Night-Mood-Releases/raw/refs/heads/main/NightMood-Chrome-0.1.52.zip">Download Night Mood 0.1.52 for Chrome</a></strong><br>
-  Test build · Desktop Chrome · Russian interface · ZIP, 465 KiB · <a href="NightMood-Chrome-0.1.52.zip.sha256">SHA-256</a>
+  <strong>Test build for desktop Chrome</strong><br>
+  <a href="https://github.com/GachiStaffilakok/Night-Mood-Releases/raw/refs/heads/main/NightMood-Chrome-0.1.52.zip"><img width="318" alt="Download Night Mood 0.1.52 for Chrome" src="art/download.png"></a><br>
+  <a href="https://github.com/GachiStaffilakok/Night-Mood-Releases/raw/refs/heads/main/NightMood-Chrome-0.1.52.zip"><strong>0.1.52 · ZIP, 465 KiB</strong></a> · <a href="NightMood-Chrome-0.1.52.zip.sha256">SHA-256</a><br>
+  Russian interface
 </p>
 
 <p align="center">
   <a href="#install">Install</a> ·
-  <a href="#update">Update</a> ·
+  <a href="#update">Update</a><br>
   <a href="#whats-new">What's new</a> ·
   <a href="#settings">Settings</a> ·
-  <a href="#feedback">Report a problem</a>
+  <a href="#feedback">Feedback</a>
+</p>
+
+<p align="center">
+  <strong>Night Mood turns light pages dark.</strong><br>
+  Auto keeps a site's own dark theme.
+</p>
+
+<p align="center">
+  <img width="410" alt="Original test article on a white page with a photograph of red leaves" src="art/reader-original.png">
+  <img width="410" alt="The same article in Auto mode with a graphite background, light text and the same photo" src="art/reader-auto.png">
+  <br><em>Same article in Chrome, first with Night Mood off, then with Auto on.</em>
 </p>
 
 ## What's new
 
-**Product names are easier to read.** On some shopping sites, Night Mood darkened the background but left the text black. It now checks the text again when the page finishes loading and when new products appear.
+**Product names are easier to read.** Some stores showed black text on dark cards. Night Mood now checks the text again as the page loads and when new items appear.
 
-| Before · 0.1.51 | After · 0.1.52 |
-| :---: | :---: |
-| ![Black heading and almost invisible labels on dark cards](catalog-before.png) | ![The same heading and category labels in light text on the same cards](catalog-after.png) |
+<p align="center">
+  <a href="art/catalog-before.png"><img width="410" alt="Before the fix, in 0.1.51. Black text on a dark background. Open the full catalog screenshot." src="art/before.png"></a>
+  <a href="art/catalog-after.png"><img width="410" alt="After the fix in 0.1.52. The heading How to choose a gift is now light. Open the full catalog screenshot." src="art/after.png"></a>
+</p>
 
-These are Chrome screenshots of the same test catalog. In 0.1.52, the heading and all 20 labels were readable after the page loaded in each of three runs.
+The heading's contrast went from **1.28:1 to 13.16:1**. In three Chrome tests, the heading and all 20 labels were readable once the test catalog loaded.
 
-- **Switch themes without reloading.** If you turn on a site's own dark mode, Auto checks the page again. A small white label on a dark map is also less likely to trigger a second dark theme.
-- **Read banners and prices.** Dark headlines stay dark on light banners. A price with its own color keeps that color when the rest of the title changes.
-- **Less lag after scrolling.** We tested a catalog with 600 items in Chrome on a Mac. When we slowed down the processor to simulate an older computer, the page picked up clicks sooner than in 0.1.50.
-- **Fewer white flashes.** We fixed one cause of a bright flash when a page loads its colors late.
-- **Clearer settings.** If Chrome saves only some of your changes, the panel shows which ones it kept.
-- **Better support for editors.** Night Mood can now reach editors inside open tabs when you install it. Turning it off restores their original colors.
+[Full catalog before](art/catalog-before.png) · [Full catalog after](art/catalog-after.png)
+
+<details>
+<summary><strong>Six more improvements in 0.1.52</strong></summary>
+
+- **Switch themes without reloading.** Auto checks again when you turn on a site's own dark mode. A small white label on a dark map is less likely to trigger a second dark theme.
+- **See prices and banners clearly.** Dark text stays dark on light banners. A price can keep its own color inside a heading.
+- **Less delay after scrolling.** In a catalog with 600 items, Chrome responded to clicks sooner than in 0.1.50. We ran this test on a Mac with the processor slowed down.
+- **Fewer white flashes.** We fixed one cause of a bright flash when a site loads its colors late.
+- **Know what was saved.** If Chrome saves only some of your changes, the panel shows which ones it kept.
+- **Use dark mode in embedded editors.** Night Mood can now reach editors in tabs that were open during installation. Turning it off restores their original colors.
+
+</details>
 
 <details>
 <summary><strong>What still needs work</strong></summary>
 
 - Text can briefly lose contrast on slow pages. Parts of Litres and Befree may keep their original colors.
 - Some toolbar icons on Chitai-Gorod can be hard to see.
-- A small gradient can still make Auto darken a page that is already dark.
+- A small gradient can still make Auto darken a page twice.
 - We saw an occasional delay after a click on Wildberries. We haven't confirmed the cause.
 
 </details>
 
 ## Install
+
+<p align="center">
+  <img width="900" alt="Pick the folder with manifest.json. The Night Mood cat peeks out of a yellow folder." src="art/install.png">
+</p>
 
 Already using Night Mood? [Update your current copy](#update) to keep your settings.
 
@@ -55,7 +80,7 @@ Already using Night Mood? [Update your current copy](#update) to keep your setti
 4. Click **Load unpacked**. Choose the folder where you can see `manifest.json` directly inside.
 5. Check that the Night Mood card says **0.1.52**. Keep only one copy enabled.
 
-Open a light page. **Auto** and **Graphite** are on by default. You can pin Night Mood from the puzzle icon next to the address bar.
+Open a light page. Night Mood starts in **Auto** with the **Graphite** palette. You can pin Night Mood from the puzzle icon next to the address bar.
 
 <details>
 <summary><strong>Chrome can't find the manifest</strong></summary>
@@ -73,6 +98,10 @@ Night Mood uses the active tab's address to find your settings for that site. It
 
 ## Update
 
+<p align="center">
+  <img width="900" alt="Keep the same folder, replace its files and use the reload arrow in Chrome's extension manager." src="art/update.png">
+</p>
+
 Updates are manual. **Save any unfinished work in open tabs first.**
 
 1. Back up your existing Night Mood folder. Keep the original folder in place.
@@ -82,24 +111,46 @@ Updates are manual. **Save any unfinished work in open tabs first.**
 
 ## Settings
 
-**The extension panel is in Russian.** The pictures below translate the controls into English. Use their positions to find the same buttons in Chrome.
+**The Chrome panel is in Russian.** These English guides show where to click.
 
-![English guide to the Night Mood panel. The cat is awake on the original page and asleep when Night Mood is on. The mode menu is at the bottom left.](modes.png)
+<p align="center">
+  <img width="370" alt="Original page. The cat is awake. Back to Auto is below the cat." src="art/guide-original.png">
+  <img width="370" alt="Dark page. The cat is asleep. Restore original is below the cat. The mode menu is at the bottom left." src="art/guide-auto.png">
+</p>
 
-- **Restore a page.** Click the sleeping cat. To switch back, open the bottom-left menu and choose the first option, **Auto**.
-- **Use one palette everywhere.** Open **Colors & light** at the bottom right. Select the left tab, **All sites**, then turn on the switch under the tabs. Choose **Graphite**, **Midnight** or **Warm** from left to right.
-- **Give one site different colors.** Turn that switch off and choose the right tab, **This site**. Other sites keep your shared colors.
+**Want the original page back?** Click the sleeping cat. To switch back to Auto, open the menu at the bottom left and choose the first option.
 
-![English guide to global settings. The left panel controls when Auto runs. The right panel shows the shared palette, brightness, contrast and warmth.](settings.png)
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="art/palettes-narrow.png">
+    <img width="900" alt="The three palettes in order. Graphite is neutral gray, Midnight is deep blue and Warm has a brown tint." src="art/palettes.png">
+  </picture>
+</p>
+
+**Use one palette everywhere.** Open **Colors & light** at the bottom right. Select the left tab, **All sites**, then turn on the switch under the tabs. Choose **Graphite**, **Midnight** or **Warm** from left to right.
+
+<p align="center">
+  <img width="370" alt="Colors and light. The shared palette switch is on. Brightness, contrast and warmth are below the color choices." src="art/guide-palette.png">
+</p>
+
+**Give one site different colors.** Turn off the shared palette switch and choose the right tab, **This site**. Other sites keep your shared colors.
 
 <details>
 <summary><strong>A light page stayed light</strong></summary>
 
 Check an ordinary website first. Chrome's own settings pages cannot use Night Mood. Open **All sites** at the top right and check that Night Mood is running. Choose **Always** on the left to let Auto work even when your computer uses a light theme. Check that Chrome allows Night Mood to run on the site, then reload the tab.
 
+<p align="center">
+  <img width="370" alt="All sites. Choose Always on the left to run Auto regardless of the computer's theme." src="art/guide-settings.png">
+</p>
+
 </details>
 
 ## Feedback
+
+<p align="center">
+  <a href="https://github.com/GachiStaffilakok/Night-Mood-Releases/issues/new"><img width="900" alt="Spot a bug? Tell us about it. Open a public issue on GitHub." src="art/feedback.png"></a>
+</p>
 
 Try switching a site's own theme on and off, then scroll through a store and click a filter. Can you read the new items? Does the filter respond right away?
 
