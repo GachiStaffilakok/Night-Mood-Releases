@@ -1,108 +1,108 @@
-![Night Mood. Тёмная тема для Chrome. Чёрный кот спит на клетчатом пледе](cover.png)
+![Night Mood. A sleepy black cat on a red blanket under the stars. Dark mode for Chrome.](cover.png)
 
 <p align="center">
-  <strong>Night Mood сам затемняет светлые страницы.</strong><br>
-  Если у сайта уже есть тёмная тема, «Авто» оставит её как есть.
+  <strong>Night Mood turns light pages dark.</strong><br>
+  If a site already uses a dark theme, Auto leaves it alone.
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/GachiStaffilakok/Night-Mood-Releases/raw/refs/heads/main/NightMood-Chrome-0.1.46.zip">Скачать Night Mood 0.1.46 для Chrome</a></strong><br>
-  Тестовая сборка · Windows и macOS · ZIP, 442 КиБ
+  <strong><a href="https://github.com/GachiStaffilakok/Night-Mood-Releases/raw/refs/heads/main/NightMood-Chrome-0.1.52.zip">Download Night Mood 0.1.52 for Chrome</a></strong><br>
+  Test build · Desktop Chrome · Russian interface · ZIP, 465 KiB · <a href="NightMood-Chrome-0.1.52.zip.sha256">SHA-256</a>
 </p>
 
 <p align="center">
-  <a href="#установка">Установка</a> ·
-  <a href="#обновление">Обновление</a> ·
-  <a href="#изменения">Что нового</a> ·
-  <a href="#настройки">Настройки</a> ·
-  <a href="#отзыв">Сообщить об ошибке</a>
+  <a href="#install">Install</a> ·
+  <a href="#update">Update</a> ·
+  <a href="#whats-new">What's new</a> ·
+  <a href="#settings">Settings</a> ·
+  <a href="#feedback">Report a problem</a>
 </p>
 
-## Установка
+## What's new
 
-Если Night Mood уже стоит, переходи к [обновлению](#обновление). Для первой установки из GitHub понадобится режим разработчика в Chrome на компьютере.
+**Product names are easier to read.** On some shopping sites, Night Mood darkened the background but left the text black. It now checks the text again when the page finishes loading and when new products appear.
 
-1. [Скачай архив 0.1.46](https://github.com/GachiStaffilakok/Night-Mood-Releases/raw/refs/heads/main/NightMood-Chrome-0.1.46.zip). Кнопка **Download ZIP** в меню **Code** скачивает весь репозиторий.
-2. Распакуй архив в отдельную папку, например `Документы/Night Mood`. Оставь её на месте. Chrome загружает расширение из этой папки.
-3. Открой `chrome://extensions/` и включи **«Режим разработчика»** справа вверху.
-4. Нажми **«Загрузить распакованное расширение»**. Выбери папку, в которой сразу виден файл `manifest.json`.
-5. Проверь, что на карточке Night Mood указана версия **0.1.46**. Если остались «Сумерки» или вторая копия Night Mood, отключи их.
-
-Открой светлый сайт. При первой установке уже выбраны **«Авто»** и **«Графит»**. Чтобы панель была под рукой, нажми на значок пазла рядом с адресной строкой и закрепи Night Mood.
-
-<details>
-<summary><strong>Chrome пишет «Не удалось загрузить манифест»</strong></summary>
-
-Открой распакованную папку. Если внутри ещё одна папка, зайди в неё. Найди `manifest.json` и выбери в Chrome папку, где лежит этот файл.
-
-</details>
-
-<details>
-<summary><strong>Зачем расширению доступ к вкладкам и сайтам</strong></summary>
-
-Night Mood определяет адрес текущей вкладки и применяет настройки сайта. Чтобы менять оформление, расширению нужен доступ к страницам HTTP и HTTPS. Настройки хранятся в Chrome на этом устройстве.
-
-В версии 0.1.46 добавили разрешение `scripting`. Оно позволяет включать тему на уже открытых страницах при установке или обновлении. Список адресов остался прежним.
-
-</details>
-
-## Обновление
-
-Сборки из GitHub обновляются вручную. Чтобы сохранить настройки, оставь прежнюю папку и карточку расширения в Chrome.
-
-1. Сделай резервную копию папки Night Mood.
-2. [Скачай 0.1.46](https://github.com/GachiStaffilakok/Night-Mood-Releases/raw/refs/heads/main/NightMood-Chrome-0.1.46.zip) и распакуй архив. Замени содержимое прежней папки файлами из архива. Проверь, что `manifest.json` лежит прямо в ней.
-3. Открой `chrome://extensions/` и нажми круглую стрелку на карточке Night Mood. Номер версии должен измениться на **0.1.46**.
-
-Если старая версия уже затемнила вкладку и панель показывает **«Обновите»**, сохрани всё, что вводил на странице, и один раз обнови эту вкладку.
-
-[Контрольная сумма архива (SHA-256)](NightMood-Chrome-0.1.46.zip.sha256)
-
-## Изменения
-
-**В 0.1.46 можно выбрать одну палитру для всех сайтов.** Например, включить «Графит» и один раз настроить яркость. При переходе на другой сайт Night Mood применит те же настройки.
-
-«Авто» раньше мог принять тёмную шапку за тёмную тему всей страницы. Теперь он проверяет и фон карточек под фотографиями. Если сначала загрузилась только шапка, Night Mood ещё раз проверит страницу, когда появится содержимое.
-
-<details>
-<summary><strong>Сравнить одну галерею до и после исправления</strong></summary>
-
-| Раньше | В 0.1.46 |
+| Before · 0.1.51 | After · 0.1.52 |
 | :---: | :---: |
-| ![Под тёмной шапкой остались белые карточки](gallery-before.png) | ![Та же галерея с графитовым фоном и светлыми подписями](gallery-after.png) |
+| ![Black heading and almost invisible labels on dark cards](catalog-before.png) | ![The same heading and category labels in light text on the same cards](catalog-after.png) |
 
-Снимки тестовой страницы в одной вкладке Chrome. Фон и подписи изменились автоматически. Все шесть участков с фотографиями совпали до пикселя.
+These are Chrome screenshots of the same test catalog. In 0.1.52, the heading and all 20 labels were readable after the page loaded in each of three runs.
 
-</details>
-
-## Настройки
-
-**«Графит» для всех сайтов.** Открой **«Цвет и свет»**, выбери **«Все сайты»** и нажми **«Графит»**. Если раньше ты настраивал сайты по отдельности, включи **«Один стиль без исключений»**. Когда выключишь этот переключатель, прежние цвета вернутся. Пауза и режим «Оригинал» сохраняются.
-
-![Слева «Все сайты» с выбранным вариантом «Всегда». Справа «Цвет и свет» с общей палитрой «Графит» и включённым переключателем «Один стиль без исключений»](settings.png)
-
-**Для одного сайта** выключи «Один стиль без исключений». В разделе «Цвет и свет» выбери **«Этот сайт»**. Например, поставь «Тёплую» для чтения. Кнопка «Вернуть общие цвета» снимет это исключение.
-
-**Чтобы вернуть исходный вид страницы**, нажми на спящего кота. Чтобы снова включить автоматическое затемнение, открой меню режима внизу панели и выбери «Авто».
-
-![Слева кот предлагает затемнить сайт, справа спит и предлагает вернуть исходное оформление](themes.png)
+- **Switch themes without reloading.** If you turn on a site's own dark mode, Auto checks the page again. A small white label on a dark map is also less likely to trigger a second dark theme.
+- **Read banners and prices.** Dark headlines stay dark on light banners. A price with its own color keeps that color when the rest of the title changes.
+- **Less lag after scrolling.** We tested a catalog with 600 items in Chrome on a Mac. When we slowed down the processor to simulate an older computer, the page picked up clicks sooner than in 0.1.50.
+- **Fewer white flashes.** We fixed one cause of a bright flash when a page loads its colors late.
+- **Clearer settings.** If Chrome saves only some of your changes, the panel shows which ones it kept.
+- **Better support for editors.** Night Mood can now reach editors inside open tabs when you install it. Turning it off restores their original colors.
 
 <details>
-<summary><strong>Страница осталась светлой</strong></summary>
+<summary><strong>What still needs work</strong></summary>
 
-На служебных страницах Chrome, включая `chrome://extensions/`, тема не меняется. Открой обычный сайт и нажми на значок Night Mood.
-
-- **«Ждём».** Открой «Все сайты». В разделе «Когда работает „Авто“ для всех сайтов» выбери **«Всегда»**. Теперь «Авто» работает даже при светлой теме системы.
-- **«Пауза» или «Оригинал».** Возобнови работу расширения или выбери «Авто» для этого сайта.
-- **«Нет доступа».** Проверь доступ Night Mood к этому сайту в настройках Chrome и обнови вкладку.
-- **«Своя тема», хотя страница белая.** [Пришли адрес и снимок страницы](#отзыв). Пока можно выбрать «Всегда тёмная» для этого сайта.
+- Text can briefly lose contrast on slow pages. Parts of Litres and Befree may keep their original colors.
+- Some toolbar icons on Chitai-Gorod can be hard to see.
+- A small gradient can still make Auto darken a page that is already dark.
+- We saw an occasional delay after a click on Wildberries. We haven't confirmed the cause.
 
 </details>
 
-## Отзыв
+## Install
 
-Открой два светлых сайта. Выбери общую палитру на первом и проверь, изменилась ли вторая вкладка без перезагрузки. На сайте с собственной тёмной темой проверь, что «Авто» сохранил её.
+Already using Night Mood? [Update your current copy](#update) to keep your settings.
 
-[Сообщи об ошибке на GitHub](https://github.com/GachiStaffilakok/Night-Mood-Releases/issues/new) или отправь отзыв тому, кто поделился ссылкой. Укажи адрес страницы, версии Chrome и Night Mood, что ты нажал и что произошло. Если сайт остался светлым, приложи снимок страницы с открытой панелью расширения.
+1. [Download the Chrome ZIP](https://github.com/GachiStaffilakok/Night-Mood-Releases/raw/refs/heads/main/NightMood-Chrome-0.1.52.zip). GitHub's **Code → Download ZIP** includes this whole page and its images.
+2. Unzip the file into a folder you'll keep, such as `Documents/Night Mood`. Chrome needs that folder every time it starts.
+3. Open `chrome://extensions/` in desktop Chrome and turn on **Developer mode**.
+4. Click **Load unpacked**. Choose the folder where you can see `manifest.json` directly inside.
+5. Check that the Night Mood card says **0.1.52**. Keep only one copy enabled.
 
-Отзыв на GitHub увидят все. Убери личные данные из ссылки и скриншота.
+Open a light page. **Auto** and **Graphite** are on by default. You can pin Night Mood from the puzzle icon next to the address bar.
+
+<details>
+<summary><strong>Chrome can't find the manifest</strong></summary>
+
+Look inside the folder you selected. If you see another folder, open it. Select the folder that contains `manifest.json` along with `popup.html` and `content.js`.
+
+</details>
+
+<details>
+<summary><strong>Why does Night Mood need access to sites and tabs?</strong></summary>
+
+Night Mood uses the active tab's address to find your settings for that site. It needs access to HTTP and HTTPS pages to change their colors. It can also apply the theme to open tabs and embedded editors when Chrome allows it. Chrome stores your settings on this device. This update adds no new permissions.
+
+</details>
+
+## Update
+
+Updates are manual. **Save any unfinished work in open tabs first.**
+
+1. Back up your existing Night Mood folder. Keep the original folder in place.
+2. [Download 0.1.52](https://github.com/GachiStaffilakok/Night-Mood-Releases/raw/refs/heads/main/NightMood-Chrome-0.1.52.zip) and unzip it. Replace the contents of the original folder. Check that `manifest.json` is still at the top level.
+3. Open `chrome://extensions/` and click the circular reload arrow on the existing Night Mood card. Check for **0.1.52**.
+4. Refresh each tab that still shows the old colors or asks you to reload.
+
+## Settings
+
+**The extension panel is in Russian.** The pictures below translate the controls into English. Use their positions to find the same buttons in Chrome.
+
+![English guide to the Night Mood panel. The cat is awake on the original page and asleep when Night Mood is on. The mode menu is at the bottom left.](modes.png)
+
+- **Restore a page.** Click the sleeping cat. To switch back, open the bottom-left menu and choose the first option, **Auto**.
+- **Use one palette everywhere.** Open **Colors & light** at the bottom right. Select the left tab, **All sites**, then turn on the switch under the tabs. Choose **Graphite**, **Midnight** or **Warm** from left to right.
+- **Give one site different colors.** Turn that switch off and choose the right tab, **This site**. Other sites keep your shared colors.
+
+![English guide to global settings. The left panel controls when Auto runs. The right panel shows the shared palette, brightness, contrast and warmth.](settings.png)
+
+<details>
+<summary><strong>A light page stayed light</strong></summary>
+
+Check an ordinary website first. Chrome's own settings pages cannot use Night Mood. Open **All sites** at the top right and check that Night Mood is running. Choose **Always** on the left to let Auto work even when your computer uses a light theme. Check that Chrome allows Night Mood to run on the site, then reload the tab.
+
+</details>
+
+## Feedback
+
+Try switching a site's own theme on and off, then scroll through a store and click a filter. Can you read the new items? Does the filter respond right away?
+
+[Report a problem on GitHub](https://github.com/GachiStaffilakok/Night-Mood-Releases/issues/new) or tell the person who sent you this build. Include the page address, your Chrome and Night Mood versions, what you clicked and what happened. A screenshot with the panel open helps.
+
+GitHub reports are public. Remove personal details from links and screenshots before posting.
